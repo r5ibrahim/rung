@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import type { Tracker } from '../lib/filter'
 import { readStored, writeStored } from '../lib/storage'
 
+// The site's first name. Renaming the key would lose everyone's saved marks.
 const KEY = 'intern-radar:tracker'
 
 function readTracker(): Tracker {

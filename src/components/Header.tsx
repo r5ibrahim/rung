@@ -11,12 +11,12 @@ interface HeaderProps {
   onToggleTheme: () => void
 }
 
-/** A radar dish seen from above: one ring, one sweep. */
+/** A ladder with its first rung filled in. */
 function Logo() {
   return (
     <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden>
-      <circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" strokeWidth="1.5" />
-      <path d="M10 10V4.5A5.5 5.5 0 0 1 15.5 10Z" fill="currentColor" />
+      <path d="M4.75 1.75v16.5M15.25 1.75v16.5M4.75 6h10.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M4.75 10.5h10.5v4H4.75z" fill="currentColor" />
     </svg>
   )
 }
@@ -64,7 +64,7 @@ export function Header({ query, onQuery, loading, onRefresh, onOpenSetup, isDark
       <div className="mx-auto flex max-w-[1320px] flex-wrap items-center gap-x-3 gap-y-2 px-4 py-2 sm:px-6 md:h-14 md:py-0">
         <div className="flex h-8 items-center gap-2">
           <Logo />
-          <span className="text-[15px] font-semibold tracking-[-0.02em]">Intern Radar</span>
+          <span className="text-[15px] font-semibold tracking-[-0.02em]">Rung</span>
         </div>
 
         <label className="relative order-last flex w-full items-center md:order-none md:ml-auto md:w-80">

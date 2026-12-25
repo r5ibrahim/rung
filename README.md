@@ -1,6 +1,6 @@
-# Intern Radar
+# Rung
 
-A fast, clean board of open and upcoming undergraduate internships, read live from a public Google Sheet.
+The first rung of your career: a fast, clean board of open and upcoming undergraduate internships, read live from a public Google Sheet.
 
 - Category tabs, search, filters and sorting
 - Open Now and Upcoming & Expected views

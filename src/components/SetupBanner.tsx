@@ -35,7 +35,7 @@ function describe(error: SheetError | null): { title: string; body: string } {
     case 'format':
       return {
         title: 'This sheet has a different layout',
-        body: 'None of its tabs has the expected header row with Company and Role. Use the Intern Radar sheet or a copy of it.',
+        body: 'None of its tabs has the expected header row with Company and Role. Use the original sheet or a copy of it.',
       }
     default:
       return { title: 'Sheet settings', body: 'Listings are read live from this Google Sheet each time you open or refresh the page.' }
